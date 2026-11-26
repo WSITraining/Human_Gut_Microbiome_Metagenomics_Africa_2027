@@ -5,29 +5,27 @@
 🧬 [Wellcome Sanger Institute](https://www.sanger.ac.uk/) <br>
 🧑‍💻 [Scientific Training and Events Website](https://coursesandconferences.wellcomeconnectingscience.org/)
 
-Add one line description of the course (the same needs to be added on the right side of the page in the description)
+Build skills in microbiome metagenomics, bioinformatics, and data interpretation to advance maternal and child health research
 
 ### Summary
 
-Add text here
+The microbiome plays a critical role in shaping early-life health, influencing immunity, nutrition, and resistance to infection. Advances in metagenomic sequencing have revealed new insights into maternal and infant microbial communities, yet capacity to generate, analyse, and interpret such data remains limited in many low- and middle-income countries (LMICs).
+
+This intensive training course is a collaboration between Wellcome Connecting Science, the Wellcome Sanger Institute, and the KEMRI-Wellcome Trust, and will provide early and mid-career researchers and scientists with cutting-edge skills in microbiome study design, sequencing, bioinformatics data analysis, and data interpretation.
+
+The course uses a blended learning model over three months, including pre-course modules, a 6-day residential workshop at KEMRI-Wellcome Trust Research Programme, Kilifi, Kenya (25–30 April 2027), and post-course mentoring and networking activities.
+
+The residential workshop will combine lectures, hands-on sessions, seminars, and discussions, progressing from fundamentals of microbiome metagenomics to applied data analysis and interpretation and professional development.
 
 ### Target Audience
 
-Add text here
-
-### Learning outcomes
-
-Add text here
-
-### Programme
-
-Add text here
+This course is open to applicants who are actively engaged in, or soon to commence, related research or work, such as early to mid-career scientists, PhD students, and postdoctoral researchers working in microbiome and maternal/child health research.
 
 ### Course Runs     
 
 | Course Date | Course Title | Location |Citation DOI |
 |-------------|--------------|----------|-------------|
-| Add Course Run Dates  | [Add Course Run Title](Add Github Repository link) | Location|Citation DOI |
+| 25–30 April 2027 | [Human Gut Microbiome Metagenomics - Africa](https://coursesandconferences.wellcomeconnectingscience.org/event/human-gut-microbiome-metagenomics-africa-20270425/) | KEMRI-Wellcome Trust Research Programme, Kilifi, Kenya |Citation DOI |
 
 ******
 
